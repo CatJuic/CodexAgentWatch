@@ -2,7 +2,7 @@
 
 在任务栏查看正在运行的 Codex 子代理数量。展开面板可以按置顶计划查看分工、状态和哪些任务还在运行。
 
-[**下载 v0.2.13 · Windows x64**](https://github.com/CatJuic/CodexAgentWatch/releases/download/v0.2.13/CodexAgentWatch-v0.2.13-win-x64.zip)　·　[发行页与校验值](https://github.com/CatJuic/CodexAgentWatch/releases/tag/v0.2.13)　·　[反馈问题](https://github.com/CatJuic/CodexAgentWatch/issues)
+[**下载 v0.2.13 · Windows x64**](https://raw.githubusercontent.com/CatJuic/CodexAgentWatch/cda31235e90521316ef908ce49b6066ea4e1bdbf/v0.2.13/CodexAgentWatch-v0.2.13-win-x64.zip)　·　[SHA-256 校验值](https://raw.githubusercontent.com/CatJuic/CodexAgentWatch/cda31235e90521316ef908ce49b6066ea4e1bdbf/v0.2.13/SHA256SUMS.txt)　·　[反馈问题](https://github.com/CatJuic/CodexAgentWatch/issues)
 
 支持彩色和磨砂玻璃两种外观，可以分别调节透明度和磨砂强度。文字与图标保持清晰，整块面板按背景亮度统一字色。
 
@@ -27,6 +27,10 @@
 
 ## 下载说明
 
-适用于 Windows 11 x64 和 .NET Framework 4.8。主程序未签名。请下载发行页的 **CodexAgentWatch-v0.2.13-win-x64.zip** 并对照 SHA256SUMS.txt 校验。GitHub 自动生成的 Source code 压缩包仅含仓库文档和演示图。
+适用于 Windows 11 x64 和 .NET Framework 4.8。主程序未签名。请通过页首链接下载 **CodexAgentWatch-v0.2.13-win-x64.zip** 并对照 SHA256SUMS.txt 校验。请使用上方的 Windows 包，GitHub 的 Source code 压缩包不含可执行程序。
 
 其他任务栏工具　[系统监控](https://github.com/CatJuic/PulseMonitor) · [Codex 用量监控](https://github.com/CatJuic/CodexMeter)
+
+## 支持作者
+
+如果这个工具帮你省了时间，欢迎[用微信赞赏作者](https://github.com/CatJuic/CodexMeter/blob/main/SUPPORT.md)，也可以点个 Star。赞赏完全自愿，所有功能都可以免费使用。
